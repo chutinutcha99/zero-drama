@@ -6,12 +6,23 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Environment & Secrets
+# Environment, Secrets & Infra State
 .env
 .env.*
 !.env.example
 *.pem
 *.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials*.json
+*secret*.json
+docker-compose.override.yml
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
 
 # Logs & Temp
 *.log
@@ -35,16 +46,16 @@ build/
 coverage/
 
 # Go / Rust
-bin/
 target/
 *.exe
 *.out
 
-# Databases & Benchmark Artifacts
+# Raw Databases & Heavy Data Artifacts (Benchmark results CSV/JSON are allowed)
 *.sqlite
 *.db
 *.duckdb
-data/
+*.parquet
+*.dump
+*.sql.gz
 pgdata/
-results/*.csv
-results/*.json
+data/raw/
