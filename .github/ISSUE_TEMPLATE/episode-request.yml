@@ -1,0 +1,33 @@
+name: "💡 Suggest an Episode / Benchmark"
+description: "Propose a system deep dive, reproducible benchmark, or technical post-mortem (zero drama)."
+title: "[Episode Request] "
+labels: ["episode-idea"]
+body:
+  - type: dropdown
+    id: pillar
+    attributes:
+      label: "Which pillar fits best?"
+      options:
+        - "⚙️ How It Works (System / Internals Deep Dive)"
+        - "🧪 Tech Lab (Benchmark / Stress Test)"
+        - "🔍 Post-Mortem (Bug / Outage Technical Breakdown)"
+        - "🛠️ Build Log (Over-Engineered Experiment)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: topic
+    attributes:
+      label: "Topic / Hypothesis"
+      description: "What system, bottleneck, or benchmark should we investigate?"
+      placeholder: "e.g., Compare SQLite WAL vs Postgres under 10k concurrent writes on a single NVMe node."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "Why is this interesting in production?"
+      description: "Any edge cases, real-world constraints, or parameters we should test?"
+    validations:
+      required: false

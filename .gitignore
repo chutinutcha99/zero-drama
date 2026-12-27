@@ -1,0 +1,50 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs & Temp
+*.log
+logs/
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / TypeScript
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# Go / Rust
+bin/
+target/
+*.exe
+*.out
+
+# Databases & Benchmark Artifacts
+*.sqlite
+*.db
+*.duckdb
+data/
+pgdata/
+results/*.csv
+results/*.json
